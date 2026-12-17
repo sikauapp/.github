@@ -4,7 +4,7 @@
 
 - 52 courses and 684 short lessons: web development, Python, Go, AI, systems and the cloud
 - Real code runs in your browser, with instant checks. Nothing to install
-- Free, with no ads
+- Free to use
 
 ## Start here
 
